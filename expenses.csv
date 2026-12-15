@@ -1,0 +1,161 @@
+date,description,amount,payment_mode
+2026-09-01,Auto fare,45,UPI
+2026-09-02,Xerox and printouts,49,UPI
+2026-09-03,Jio recharge,299,UPI
+2026-09-04,Juice corner,40,Cash
+2026-09-04,Zomato order,294,UPI
+2026-09-04,Metro card recharge,243,UPI
+2026-09-05,Spotify Premium student,59,UPI
+2026-09-05,Pharmacy,296,UPI
+2026-09-05,Swiggy order,376,UPI
+2026-09-05,Canteen lunch,65,UPI
+2026-09-06,Myntra order,662,Debit Card
+2026-09-06,Juice corner,63,UPI
+2026-09-06,Juice corner,80,Cash
+2026-09-08,Netflix share,149,UPI
+2026-09-08,Zomato order,274,UPI
+2026-09-10,Zomato order,298,UPI
+2026-09-11,Maggi point,60,Debit Card
+2026-09-12,YouTube Premium,89,UPI
+2026-09-12,Bus pass,191,UPI
+2026-09-12,Juice corner,60,UPI
+2026-09-13,Zomato order,243,Cash
+2026-09-13,Domino's pizza,316,Cash
+2026-09-13,Maggi point,69,UPI
+2026-09-14,Uber ride,118,UPI
+2026-09-14,Zomato order,215,UPI
+2026-09-15,Domino's pizza,265,UPI
+2026-09-15,Domino's pizza,368,UPI
+2026-09-16,Haircut,178,Cash
+2026-09-17,Ola cab,196,UPI
+2026-09-18,Domino's pizza,444,UPI
+2026-09-19,Zomato order,219,UPI
+2026-09-19,Juice corner,80,UPI
+2026-09-19,Bus pass,100,UPI
+2026-09-20,Swiggy order,384,Credit Card
+2026-09-21,Domino's pizza,491,UPI
+2026-09-22,Zomato order,348,UPI
+2026-09-23,Maggi point,52,Cash
+2026-09-23,Zomato order,417,UPI
+2026-09-24,Chai and samosa,58,UPI
+2026-09-24,Ola cab,96,UPI
+2026-09-25,Domino's pizza,305,UPI
+2026-09-25,Xerox and printouts,62,UPI
+2026-09-26,Domino's pizza,282,Cash
+2026-09-26,Swiggy order,331,UPI
+2026-09-27,Juice corner,70,Cash
+2026-09-27,Zomato order,204,UPI
+2026-09-28,Juice corner,86,UPI
+2026-09-28,Maggi point,46,UPI
+2026-09-29,Ola cab,217,UPI
+2026-09-30,Chai and samosa,37,Debit Card
+2026-09-30,Bus pass,112,UPI
+2026-10-02,Metro card recharge,207,UPI
+2026-10-02,Zomato order,284,UPI
+2026-10-02,Gym day pass,200,Cash
+2026-10-03,Jio recharge,299,UPI
+2026-10-03,Chai and samosa,52,Credit Card
+2026-10-03,Juice corner,75,Cash
+2026-10-04,Canteen lunch,97,Cash
+2026-10-04,Metro card recharge,264,Debit Card
+2026-10-04,Canteen lunch,107,UPI
+2026-10-05,Spotify Premium student,59,UPI
+2026-10-05,Amazon order,438,Cash
+2026-10-06,Chai and samosa,33,Credit Card
+2026-10-08,Netflix share,149,UPI
+2026-10-08,Swiggy order,212,Cash
+2026-10-08,Auto fare,55,UPI
+2026-10-09,Canteen lunch,60,UPI
+2026-10-09,Swiggy order,397,Cash
+2026-10-10,Domino's pizza,303,UPI
+2026-10-10,Auto fare,86,UPI
+2026-10-11,Zomato order,292,Debit Card
+2026-10-11,Maggi point,59,Cash
+2026-10-12,YouTube Premium,89,UPI
+2026-10-14,Myntra Diwali sale,2149,Debit Card
+2026-10-15,Swiggy order,232,Cash
+2026-10-16,Gym day pass,105,UPI
+2026-10-16,Domino's pizza,374,UPI
+2026-10-17,Maggi point,56,UPI
+2026-10-17,Flipkart order,335,Debit Card
+2026-10-17,Chai and samosa,47,Cash
+2026-10-18,Chai and samosa,34,UPI
+2026-10-18,PVR movie ticket,424,UPI
+2026-10-18,Swiggy order,390,Debit Card
+2026-10-20,Amazon festive order,1612,Credit Card
+2026-10-20,Domino's pizza,440,UPI
+2026-10-20,Zomato order,401,UPI
+2026-10-21,Canteen lunch,71,Cash
+2026-10-21,Swiggy order,360,Debit Card
+2026-10-22,Uber ride,210,UPI
+2026-10-22,Swiggy order,200,Cash
+2026-10-23,Juice corner,54,UPI
+2026-10-23,Swiggy order,238,Debit Card
+2026-10-24,Juice corner,44,Credit Card
+2026-10-24,Swiggy order,249,Cash
+2026-10-25,Swiggy order,205,UPI
+2026-10-25,Haircut,124,Cash
+2026-10-25,Canteen lunch,67,Debit Card
+2026-10-26,Chai and samosa,49,Credit Card
+2026-10-26,Bus pass,124,UPI
+2026-10-28,Swiggy order,270,UPI
+2026-10-29,Auto fare,72,UPI
+2026-10-29,Maggi point,47,Cash
+2026-10-30,Domino's pizza,281,UPI
+2026-10-31,Domino's pizza,394,UPI
+2026-10-31,Domino's pizza,462,UPI
+2026-11-01,Chai and samosa,44,UPI
+2026-11-01,Zomato order,310,UPI
+2026-11-02,Maggi point,45,UPI
+2026-11-03,Jio recharge,299,UPI
+2026-11-04,Zomato order,386,UPI
+2026-11-04,Ola cab,201,Cash
+2026-11-05,Spotify Premium student,59,UPI
+2026-11-05,Zomato order,363,Cash
+2026-11-05,Chai and samosa,58,Cash
+2026-11-07,Juice corner,67,UPI
+2026-11-08,Netflix share,149,UPI
+2026-11-08,Juice corner,47,UPI
+2026-11-08,Juice corner,69,Cash
+2026-11-08,Canteen lunch,95,UPI
+2026-11-09,Domino's pizza,358,Debit Card
+2026-11-09,Domino's pizza,457,Cash
+2026-11-10,Juice corner,80,UPI
+2026-11-10,Chai and samosa,38,Cash
+2026-11-11,Swiggy order,272,UPI
+2026-11-11,Auto fare,51,UPI
+2026-11-12,YouTube Premium,89,UPI
+2026-11-12,Ola cab,96,UPI
+2026-11-12,Zomato order,239,UPI
+2026-11-13,Chai and samosa,42,Debit Card
+2026-11-13,Chai and samosa,31,UPI
+2026-11-14,Juice corner,66,UPI
+2026-11-14,Swiggy order,352,UPI
+2026-11-14,Chai and samosa,30,Credit Card
+2026-11-15,Chai and samosa,37,UPI
+2026-11-15,Chai and samosa,30,UPI
+2026-11-16,Juice corner,69,Debit Card
+2026-11-17,Domino's pizza,393,Cash
+2026-11-17,Canteen lunch,101,UPI
+2026-11-18,Metro card recharge,235,Cash
+2026-11-18,Chai and samosa,40,UPI
+2026-11-19,Juice corner,45,UPI
+2026-11-19,PVR movie ticket,416,UPI
+2026-11-21,Ola cab,199,Cash
+2026-11-21,Zomato order,212,UPI
+2026-11-21,Juice corner,41,Cash
+2026-11-22,Domino's pizza,404,Credit Card
+2026-11-22,Auto fare,36,UPI
+2026-11-22,Maggi point,47,Cash
+2026-11-23,Chai and samosa,60,Cash
+2026-11-23,Cafe hangout,261,Cash
+2026-11-23,Canteen lunch,97,Cash
+2026-11-24,Metro card recharge,284,UPI
+2026-11-25,Canteen lunch,114,UPI
+2026-11-26,Maggi point,69,Cash
+2026-11-27,Domino's pizza,455,Debit Card
+2026-11-28,Canteen lunch,77,Debit Card
+2026-11-28,Metro card recharge,272,Cash
+2026-11-28,Swiggy order,378,UPI
+2026-11-29,Chai and samosa,57,UPI
+2026-11-30,Swiggy order,231,Debit Card
